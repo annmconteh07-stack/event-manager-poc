@@ -1,0 +1,69 @@
+The Event Manager is a simple web application that allows users to create, view, and manage events in one place. It is designed as a lightweight planning tool where users can quickly log event details and retrieve them later.
+
+The goal of the project is to demonstrate full-stack development using a modern web stack with real database integration.
+
+⚙️ What the App Does
+
+The application allows users to:
+
+➕ Create new events with a title and notes
+📋 View a list of all saved events
+🔍 Open individual events to see details
+🗑️ Delete events when no longer needed (optional enhancement)
+
+Each event is stored permanently in a Postgres database, meaning data is not lost when the page refreshes.
+
+🧩 Core Features
+1. Event Creation
+
+Users can fill a simple form to add:
+
+Event title
+Event notes
+Optional date
+
+This data is saved directly into the database.
+
+2. Event Listing
+
+All created events are displayed in a clean list format, allowing users to quickly see what they have planned.
+
+3. Persistent Storage
+
+All event data is stored in a PostgreSQL database (via Supabase), ensuring reliability and persistence.
+
+4. Simple Navigation
+
+The app includes:
+
+Home page (navigation hub)
+Events page (view all events)
+Create event page (add new events)
+🛠️ Tech Stack
+Frontend: Next.js
+ (App Router)
+Styling: Tailwind CSS
+Database: Supabase Postgres
+Hosting (optional): Vercel
+💡 Why This Project
+
+This project was built to demonstrate:
+
+Full-stack development skills
+Database integration using Postgres
+CRUD operations (Create, Read, Delete)
+Clean component-based UI design with Next.js
+Practical use of modern developer tools
+🤖 AI Assistance Note
+
+During development, AI-generated code was used to speed up setup, but one issue had to be corrected manually:
+
+The initial App Router structure did not correctly handle routing in Next.js, so it was adjusted to match proper folder-based routing conventions.
+🚀 Result
+
+The final product is a working event management system that successfully:
+
+Stores data in a real database
+Displays dynamic content
+Supports user interaction
+Runs with npm install && npm run dev on a fresh clone
